@@ -1,0 +1,20 @@
+#include<stdio.h>
+struct student
+{
+    int roll;
+    int marks;
+};
+
+int main()
+{
+    struct student s;
+    struct student *ptr;
+
+    ptr=&s;
+
+    printf("Enter the roll number and marks");
+    scanf("%d%d",&ptr->marks,&ptr->roll);
+
+    printf("the marks and roll number is %d and %d",ptr->marks,ptr->roll);
+    return 0;
+}
