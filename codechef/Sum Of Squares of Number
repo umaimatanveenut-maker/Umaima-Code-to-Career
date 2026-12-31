@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+    int n,i,ssum=0;
+    printf("Enter the number");
+    scanf("%d",&n);
+
+    for(i=1;i<=n;i++)
+    {
+    ssum+=i*i;
+    }
+    printf("%d",ssum);
+
+    return 0;
+}
