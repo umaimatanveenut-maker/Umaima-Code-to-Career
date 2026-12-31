@@ -7,7 +7,7 @@ LeetCode, CodeChef &amp; . Synced by SolveBase.
 
 Synced automatically by SolveBase.
 
-**Total solved: 5**
+**Total solved: 6**
 
 ## Codeforces
 
@@ -46,13 +46,13 @@ Solutions from the CSES Problem Set, organized by section.
 
 Solutions organized by difficulty rating.
 
-**Solved: 4**
+**Solved: 5**
 
 | Difficulty | Solved |
 | --- | --- |
 | [200](./codechef/200) | 1 |
 | [400](./codechef/400) | 2 |
-| [600](./codechef/600) | 1 |
+| [600](./codechef/600) | 2 |
 
 
 ## GeeksforGeeks
